@@ -41,7 +41,7 @@ Each item type has its own specific information. For example, books have page co
 - `DVD.h` / `DVD.cpp` - DVD item class
 - `ResearchPaper.h` / `ResearchPaper.cpp` - research paper item class
 - `Library.h` / `Library.cpp` - main library operations such as adding, searching, sorting, borrowing, returning, saving/loading, and reports
-- `utils.h` / `Utils.cpp` - input validation and date helper functions
+- `Utils.h` / `Utils.cpp` - input validation and date helper functions
 - `library_data.txt` - sample data file used for loading and saving items
 
 ## Build
