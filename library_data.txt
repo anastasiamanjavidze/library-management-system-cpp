@@ -1,0 +1,8 @@
+Book|101|Clean Code|Robert C. Martin|2008|1|464|Programming
+Book|102|The C++ Programming Language|Bjarne Stroustrup|2013|1|1376|Programming
+Magazine|201|National Geographic|National Geographic Society|2024|1|5|May
+Magazine|202|Scientific American|Springer Nature|2023|0|11|November|Nino Beridze|2026-07-01
+DVD|301|Inception|Christopher Nolan|2010|1|148|PG-13
+DVD|302|The Matrix|The Wachowskis|1999|0|136|R|Giorgi Kapanadze|2026-06-28
+ResearchPaper|401|Attention Is All You Need|Vaswani et al.|2017|1|NeurIPS|10.48550/arXiv.1706.03762
+ResearchPaper|402|ImageNet Classification with Deep Convolutional Neural Networks|Krizhevsky et al.|2012|1|NeurIPS|10.1145/3065386
